@@ -108,7 +108,9 @@ I'm **Roshita Korlana**, a final-year BCA (Data Science) student passionate abou
 </div>
 
 ### 🧠 NeuroPilot AI
+
 An adaptive learning and career guidance platform featuring:
+
 - AI Mentor
 - AI Resume Analyzer
 - Mock Interview
@@ -118,6 +120,7 @@ An adaptive learning and career guidance platform featuring:
 **Tech:** React, Node.js, Express, MongoDB, OpenAI / Gemini.
 
 ### 🏥 SmartMedi
+
 A smart healthcare vending kiosk designed to improve accessible healthcare support.
 
 - Patient registration and management.
@@ -231,7 +234,7 @@ jobs:
 <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://www.instagram.com/roshhhh___/">
+<a href="https://www.instagram.com/roshhhh__/">
 <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
